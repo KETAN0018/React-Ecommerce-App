@@ -1,0 +1,419 @@
+PROJECT 1: MODERN REACT E-COMMERCE STORE
+
+Act as an experienced React frontend developer and mentor. Help me build a complete, working, modern React E-Commerce Store project from scratch.
+
+1. Project Background
+
+I am a BCA student and a beginner-level frontend developer. I want to create this project as a college/ internship assignment.
+
+The project should look like it was genuinely developed by a student who understands React fundamentals.
+
+Important:
+
+- Do not make the code unnecessarily complicated.
+- Use beginner-friendly React concepts.
+- Write clean, readable and properly organized code.
+- Add comments where useful.
+- Do not use overly advanced architecture.
+- Explain important implementation steps in simple language.
+- The project must be fully functional, not just a UI design.
+
+2. Project Name
+
+ShopEase – Modern React E-Commerce Store
+
+Create a modern online shopping website where users can browse products, search, filter, add products to their cart and complete a mock checkout.
+
+3. Technology Stack
+
+Use the following technologies:
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Hooks (useState, useEffect, useContext)
+- React Router DOM
+- Lucide React Icons
+- LocalStorage for cart persistence
+
+Important:
+
+- Use JavaScript, not TypeScript.
+- Use normal CSS, not Tailwind CSS.
+- Do not use a backend or database.
+- Use LocalStorage for saving cart data.
+- Do not use paid APIs.
+- Keep the project easy to run locally and deploy on Vercel.
+
+4. Website Design
+
+Create a professional, attractive and modern e-commerce design.
+
+Design inspiration:
+
+- Amazon
+- Flipkart
+- Myntra
+- Modern minimal online stores
+
+Design requirements:
+
+- Clean white background.
+- Professional dark text.
+- Blue or purple primary accent color.
+- Attractive product cards.
+- Smooth hover effects.
+- Rounded corners.
+- Soft shadows.
+- Proper spacing and typography.
+- Responsive navigation bar.
+- Mobile-friendly layout.
+
+Do not directly copy any existing website.
+
+5. Website Pages
+
+Create the following pages:
+
+A. Home Page
+
+- Responsive navigation bar.
+- Brand logo: ShopEase.
+- Home, Shop, About and Contact navigation links.
+- Search bar.
+- Shopping cart icon with live item count.
+- Hero banner with attractive heading.
+- Shop Now button.
+- Featured products section.
+- Popular categories section.
+- New arrivals section.
+- Promotional banner.
+- Footer with useful links and social icons.
+
+B. Shop Page
+
+- Display all products in a responsive grid.
+- Product image.
+- Product name.
+- Category.
+- Price.
+- Original price where applicable.
+- Discount badge.
+- Rating.
+- Add to Cart button.
+- View Product button.
+
+Add at least 20 sample products from categories such as:
+
+- Electronics
+- Fashion
+- Shoes
+- Accessories
+- Home & Living
+
+Use working product images with reliable image URLs.
+
+C. Product Details Page
+
+When a user clicks on a product:
+
+- Display a large product image.
+- Product title.
+- Price.
+- Description.
+- Category.
+- Rating.
+- Quantity selector.
+- Add to Cart button.
+- Related products section.
+
+D. Cart Drawer / Cart Page
+
+Create a functional shopping cart.
+
+Features:
+
+- Open cart drawer when the cart icon is clicked.
+- Display selected products.
+- Product image and title.
+- Product price.
+- Increase quantity.
+- Decrease quantity.
+- Remove product.
+- Display subtotal.
+- Display total items.
+- Display total price.
+- Continue Shopping button.
+- Proceed to Checkout button.
+
+Cart calculations must update instantly.
+
+E. Checkout Page / Modal
+
+Create a complete mock checkout process.
+
+Customer form fields:
+
+- Full Name
+- Email Address
+- Phone Number
+- Full Delivery Address
+- City
+- State
+- PIN Code
+
+Requirements:
+
+- Required field validation.
+- Valid email validation.
+- Indian 10-digit mobile number validation.
+- Indian 6-digit PIN code validation.
+- Order summary.
+- Total amount.
+- Place Order button.
+
+After successful submission:
+
+- Generate a unique order ID.
+- Show order success screen.
+- Display customer name.
+- Display order ID.
+- Display ordered products.
+- Display total amount.
+- Provide Continue Shopping button.
+- Clear the cart after successful order.
+
+Important: This is a demo checkout. Do not collect real payment information or pretend that an actual payment has been processed.
+
+6. Search and Filtering System
+
+Implement fully working search and filtering.
+
+Features:
+
+- Search products by name.
+- Filter by category.
+- Filter by minimum and maximum price.
+- Sort by price low to high.
+- Sort by price high to low.
+- Sort by newest.
+- Filter by rating if sample ratings are available.
+- Clear all filters button.
+- Show a No Products Found message.
+
+All filters should work together dynamically.
+
+7. State Management
+
+Use React Context API for global cart management.
+
+Create:
+
+- CartContext
+- CartProvider
+- useCart custom hook (if useful)
+
+Functions:
+
+- addToCart()
+- removeFromCart()
+- increaseQuantity()
+- decreaseQuantity()
+- clearCart()
+- getCartTotal()
+- getCartCount()
+
+Store cart data in LocalStorage.
+
+When the page refreshes, cart data should remain available.
+
+Prevent duplicate cart entries by increasing the quantity of an existing product.
+
+8. Component Structure
+
+Create reusable React components:
+
+- Navbar
+- Footer
+- HeroSection
+- CategorySection
+- ProductCard
+- ProductGrid
+- SearchBar
+- FilterSidebar
+- CartDrawer
+- CartItem
+- CheckoutForm
+- OrderSuccess
+- NewsletterSection
+- LoadingState
+- EmptyState
+
+Use React Router for navigation.
+
+9. Folder Structure
+
+Organize the project professionally:
+
+src/
+assets/
+components/
+Navbar.jsx
+Footer.jsx
+ProductCard.jsx
+ProductGrid.jsx
+CartDrawer.jsx
+FilterSidebar.jsx
+HeroSection.jsx
+context/
+CartContext.jsx
+data/
+products.js
+pages/
+Home.jsx
+Shop.jsx
+ProductDetails.jsx
+Checkout.jsx
+OrderSuccess.jsx
+About.jsx
+Contact.jsx
+hooks/
+utils/
+App.jsx
+main.jsx
+index.css
+
+Also include:
+
+- package.json
+- index.html
+- README.md
+- vercel.json if needed
+
+10. Responsive Design
+
+Make the entire website responsive.
+
+Desktop:
+
+- Full navigation bar.
+- Multi-column product grid.
+- Sidebar filters.
+
+Tablet:
+
+- Adjusted product grid.
+- Responsive navigation.
+
+Mobile:
+
+- Mobile-friendly navigation.
+- Two-column or one-column product grid depending on screen width.
+- Full-width cart drawer.
+- Properly sized buttons and forms.
+- No horizontal scrolling.
+
+11. Extra Features
+
+Add these features if they can be implemented cleanly:
+
+- Wishlist using LocalStorage.
+- Toast notifications when adding products.
+- Product loading skeleton.
+- Back to top button.
+- Product rating display.
+- Sale and new arrival badges.
+- Newsletter UI.
+- Empty cart illustration.
+- 404 Not Found page.
+
+12. Code Quality
+
+Follow these rules:
+
+- Use reusable components.
+- Use proper React keys.
+- Avoid unnecessary code duplication.
+- Use semantic HTML.
+- Keep CSS organized.
+- Use meaningful variable names.
+- Handle empty states.
+- Avoid console errors.
+- Avoid broken images.
+- Ensure all buttons have working actions.
+- Do not leave placeholder buttons.
+- Do not provide incomplete code.
+- Do not use fake functionality.
+
+13. README Documentation
+
+Create a professional README.md containing:
+
+- Project name.
+- Project description.
+- Features.
+- Technologies used.
+- Screenshots section with placeholders.
+- Folder structure.
+- Installation steps.
+- How to run the project.
+- Deployment instructions.
+- Future improvements.
+
+14. GitHub and Vercel Deployment
+
+Prepare the project for deployment.
+
+Explain:
+
+1. How to install dependencies.
+2. How to run locally.
+3. How to create a GitHub repository.
+4. How to push the project to GitHub.
+5. How to deploy the project on Vercel.
+6. How to verify the deployed website.
+
+Ensure the project works after deployment.
+
+15. Important Development Instructions
+
+Build this project step by step.
+
+First show:
+
+1. Project overview.
+2. Features list.
+3. Technology stack.
+4. Complete folder structure.
+5. Installation commands.
+
+Then create each file with its complete code.
+
+For every file:
+
+- Show the exact file path.
+- Provide complete code.
+- Explain briefly what the file does.
+- Never skip important files.
+- Never write "same as above".
+- Never use incomplete placeholder code.
+
+If the response becomes too long, divide the project into logical parts and continue from the exact point where you stopped.
+
+Do not generate the entire project as one incomplete code snippet.
+
+Before finishing, verify the complete implementation against all requirements.
+
+FINAL GOAL
+
+I want a complete, professional-looking, beginner-friendly React E-Commerce Store that I can:
+
+- Run on my laptop.
+- Understand and explain during a college viva.
+- Upload to GitHub.
+- Deploy on Vercel.
+- Submit as my frontend development assignment.
+
+Start building the project from scratch now.
